@@ -76,7 +76,7 @@ description: 画面やアプリの情報量を減らし、認知負荷を下げ�
 - **支援**は残してよいが、必須より目立たせない（原則 B 以下）。
 - 消した後、同じ利用場面で必須＋支援（中心は必須）で場面が成立するか確かめる。成立しなければ消しすぎではなく判定文の書き間違いを疑う。
 
-**差し戻しの閾値：** 行き先の実行が、機能そのものの廃止・新設、複数機能にまたがる再構成、コンセプト文の変更に及ぶ場合は、本スキルの範囲外として分け、利用者（または、環境にあれば concept-driven-ux のような担当スキル）へ判断を渡す。担当がなければ、決めずに利用者へ報告して止める。
+**差し戻しの閾値：** 行き先の実行が、機能そのものの廃止・新設、複数機能にまたがる再構成、コンセプト文の変更に及ぶ場合は、本スキルの範囲外として分け、利用者（または、環境にあれば concept-driven-ux-improvement-skill のような担当スキル）へ判断を渡す。担当がなければ、決めずに利用者へ報告して止める。
 
 ### ノイズの典型（探すときの当たり）
 
@@ -189,5 +189,5 @@ description: 画面やアプリの情報量を減らし、認知負荷を下げ�
 
 次のスキルが環境にあれば併用する。無ければ、本スキルだけで完結し、必要な判断は利用者へ報告して渡す。
 
-- 画面で一番見せたいこと・方針：meaningful-app-ui-design-skill（正本）／コンセプト文の決定と変更：concept-driven-ux／要素の強弱：experience-balance-review-skill／質感：simple_glass／M3のコンポーネント：material_design_3_ui／オンボーディング分割：mobile-onboarding-design-skill。
+- 画面で一番見せたいこと・方針：meaningful-app-ui-design-skill（正本）／コンセプト文の決定と変更：concept-driven-ux-improvement-skill／要素の強弱：experience-balance-review-skill／質感：simple-glass-ui-skill／M3のコンポーネント：material-design-3-ui-skill／オンボーディング分割：mobile-onboarding-design-skill。
 - 併用時も、分割と段階表示の原則は本スキルを優先する。
