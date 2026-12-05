@@ -1,5 +1,5 @@
 ---
-name: minimal-information-design
+name: minimal-information-design-skill
 description: 画面やアプリの情報量を減らし、認知負荷を下げ、読まなくても直感で使えるようにする。「情報量を減らして」「ごちゃごちゃしてる」「文字が多い」「分かりにくい」「シンプルにして」「直感的にして」「ノイズを消して」「要らないものを整理して」「同じことを2回表示している」などの依頼で使う。モバイル・デスクトップ・Webの新規設計にも既存画面の削減監査にも対応。項目をコンセプトに照らして必須／支援／ノイズに仕分け、重複を除き、文字を図形やUIに置き換え、残りを畳む・分ける・段階表示する。コンセプト文そのものの決定や、見た目の質感・ブランド設計は対象外。Reduce information overload in app UIs - triage items against the product concept, remove noise and duplication, replace text with visual cues, reveal secondary details progressively, with accessibility checks.
 ---
 
@@ -189,5 +189,5 @@ description: 画面やアプリの情報量を減らし、認知負荷を下げ�
 
 次のスキルが環境にあれば併用する。無ければ、本スキルだけで完結し、必要な判断は利用者へ報告して渡す。
 
-- 画面で一番見せたいこと・方針：meaningful_app_design（正本）／コンセプト文の決定と変更：concept-driven-ux／要素の強弱：experience-balance／質感：simple_glass／M3のコンポーネント：material_design_3_ui／オンボーディング分割：mobile_onboarding。
+- 画面で一番見せたいこと・方針：meaningful-app-ui-design-skill（正本）／コンセプト文の決定と変更：concept-driven-ux／要素の強弱：experience-balance-review-skill／質感：simple_glass／M3のコンポーネント：material_design_3_ui／オンボーディング分割：mobile-onboarding-design-skill。
 - 併用時も、分割と段階表示の原則は本スキルを優先する。
