@@ -9,7 +9,9 @@
 ## 特徴
 
 - **物差しは1つ**：「読まなくても分かるか。3秒で次にすることが分かるか」
-- **コンセプト仕分け**：必須は判定文「これが無くなると、コンセプトの［要素］が成立しなくなる」が書けるものだけ。ノイズ（無関係・阻害）は対照表で見比べて消し、ノイズ率で前後を記録する
+- **コンセプト仕分け**：必須は判定文「これが無くなると、コンセプトの［要素］が成立しなくなる」が書けるものだけ。ノイズ（無関係・阻害）はレイヤーごとの対照表で見比べ、ノイズ率で前後を記録する
+- **制約項目は消さない**：法令・規約・安全・アクセシビリティ・退会・同意・エラー回復は、コンセプトの判定対象外として別枠で守る
+- **削除は提案まで**：項目の削除・移設は、根拠つきの提案を出し、承認された項目だけ実行する。機能の廃止・新設は差し戻す
 - **重複の排除**：同じ情報は正本1か所に寄せ、流れの中で伝えたことは前提にして差分だけを残す（例外4種つき）
 - **仕分けの型**：残った要素を A（常時表示）／B（畳む・後出し）／C（消す・別場所・既定値）に分け、行き先のない要素は残さない
 - **置換の優先順位**：実物・状態 → アイコン＋色 → 図形と量 → 色と状態変化 → 短い文字 → 文章（最終手段）
@@ -22,11 +24,15 @@
 
 | ファイル | 内容 |
 | --- | --- |
-| `skills/minimal-information-design/SKILL.md` | スキル本体（8原則、コンセプト仕分け、重複の排除、重要度ランク、数え方、作業の流れ、検証の正本） |
+| `skills/minimal-information-design/SKILL.md` | スキル本体（8原則、コンセプト仕分け、重複の排除、重要度ランク、作業の流れ） |
+| `skills/minimal-information-design/references/verification.md` | 検証の定義と手順の正本（アクセシビリティの具体基準を含む） |
+| `skills/minimal-information-design/references/report.md` | 報告の形（要約5行＋詳細の二段） |
+| `skills/minimal-information-design/references/examples.md` | 架空画面での通し例（仕分け→削減→検証） |
+| `skills/minimal-information-design/evals/trigger-tests.md` | 発動テストと行動テスト |
 | `skills/minimal-information-design/references/concept-noise-map.md` | コンセプト仕分けの様式（判定記録、対照表、ノイズ率、記入例） |
 | `skills/minimal-information-design/references/checklist.md` | 棚卸し記録、数値の目安、仕分けと検証の記録欄 |
 | `skills/minimal-information-design/references/patterns.md` | 置換・分割・並び順・段階表示・切り捨て・重複の場面別パターン |
-| `skills/minimal-information-design/skill.yaml` | Muse 用スキル定義 |
+| `skills/minimal-information-design/skill.yaml` | スキル定義（メタデータ。一部の実行環境が読む） |
 | `skills/minimal-information-design/agents/openai.yaml` | Codex 用インターフェース定義 |
 
 ## インストール
@@ -60,7 +66,7 @@ cp -R minimal-information-design-skill/skills/minimal-information-design "$HOME/
 
 ## 経緯
 
-2026-11-17 に作成し、同日に独立審査（条件付き合格 → 指摘6件すべて解消 → 再審査で合格）を経て v1.0.0 として公開。2026-11-22 に Agent Skills 標準形式への対応と、コンセプト軸の仕分け・重複の排除の追加を行い、独立審査を経て v1.1.0 とした。
+2026-11-17 に v1.0.0、2026-11-22 に v1.1.0（Agent Skills 標準形式への対応、コンセプト軸の仕分け、重複の排除）を公開。2026-12-05 の v1.2.0 は、厳格レビューの指摘（制約項目の欠落、承認ゲートの欠如、発動条件の位置、記述の矛盾、分量）への対応。過去の「独立審査」の記録はこのリポジトリに残していない。v1.2.0 以降のレビューは、指摘と対応を CHANGELOG に記す。
 
 ## License
 
